@@ -4,7 +4,7 @@ deps:
 	go mod tidy
 
 build:
-	go build -o alert-scheduler ./...
+	go build -o alert-scheduler .
 
 run:
 	go run ./main.go
